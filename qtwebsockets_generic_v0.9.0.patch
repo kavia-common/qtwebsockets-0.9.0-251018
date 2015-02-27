@@ -1,6 +1,6 @@
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.cpp qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.cpp
---- qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.cpp	2015-01-26 12:55:25.021073579 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.cpp qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.cpp	2015-02-27 09:16:12.296183559 +0000
 @@ -1,47 +1,5 @@
 -/****************************************************************************
 -**
@@ -50,9 +50,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
  
  //! [constructor]
  EchoClient::EchoClient(const QUrl &url, QObject *parent) :
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.h qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.h
---- qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.h	2015-01-26 12:55:25.021073579 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.h qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.h
+--- qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.h	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.h	2015-02-27 09:16:12.296183559 +0000
 @@ -1,50 +1,8 @@
 -/****************************************************************************
 -**
@@ -106,9 +106,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
  
  class EchoClient : public QObject
  {
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.pro qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.pro
---- qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.pro	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.pro	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.pro qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.pro
+--- qtwebsockets-0.9.0-unpatched/examples/echoclient/echoclient.pro	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoclient/echoclient.pro	2015-02-27 09:16:12.328182725 +0000
 @@ -5,6 +5,8 @@
  CONFIG   += console
  CONFIG   -= app_bundle
@@ -118,9 +118,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
  TEMPLATE = app
  
  SOURCES += \
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoclient/main.cpp qtwebsockets-0.9.0-patched/examples/echoclient/main.cpp
---- qtwebsockets-0.9.0-unpatched/examples/echoclient/main.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoclient/main.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoclient/main.cpp qtwebsockets-0.9.0-patched/examples/echoclient/main.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/echoclient/main.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoclient/main.cpp	2015-02-27 09:16:12.328182725 +0000
 @@ -1,44 +1,4 @@
 -/****************************************************************************
 -**
@@ -167,8 +167,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
  #include "echoclient.h"
  
  int main(int argc, char *argv[])
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoclient.html qtwebsockets-0.9.0-patched/examples/echoserver/echoclient.html
---- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoclient.html	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoclient.html qtwebsockets-0.9.0-patched/examples/echoserver/echoclient.html
+--- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoclient.html	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/echoserver/echoclient.html	1970-01-01 01:00:00.000000000 +0100
 @@ -1,102 +0,0 @@
 -<html>
@@ -273,9 +273,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
 -        </script>
 -    </body>
 -</html>
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.cpp qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.cpp
---- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.cpp qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.cpp	2015-02-27 09:16:12.328182725 +0000
 @@ -1,49 +1,7 @@
 -/****************************************************************************
 -**
@@ -338,9 +338,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
      if (m_pWebSocketServer->listen(QHostAddress::Any, port))
      {
          qDebug() << "Echoserver listening on port" << port;
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.h qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.h
---- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.h qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.h
+--- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.h	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.h	2015-02-27 09:16:12.328182725 +0000
 @@ -1,52 +1,12 @@
 -/****************************************************************************
 -**
@@ -399,9 +399,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
  
  class EchoServer : public QObject
  {
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.pro qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.pro
---- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.pro	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.pro	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.pro qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.pro
+--- qtwebsockets-0.9.0-unpatched/examples/echoserver/echoserver.pro	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoserver/echoserver.pro	2015-02-27 09:16:12.328182725 +0000
 @@ -5,6 +5,8 @@
  CONFIG   += console
  CONFIG   -= app_bundle
@@ -417,9 +417,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
      echoserver.h
 -
 -OTHER_FILES += echoclient.html
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/echoserver/main.cpp qtwebsockets-0.9.0-patched/examples/echoserver/main.cpp
---- qtwebsockets-0.9.0-unpatched/examples/echoserver/main.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/echoserver/main.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/echoserver/main.cpp qtwebsockets-0.9.0-patched/examples/echoserver/main.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/echoserver/main.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/echoserver/main.cpp	2015-02-27 09:16:12.328182725 +0000
 @@ -1,44 +1,4 @@
 -/****************************************************************************
 -**
@@ -466,9 +466,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ech
  #include "echoserver.h"
  
  int main(int argc, char *argv[])
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/examples.pro qtwebsockets-0.9.0-patched/examples/examples.pro
---- qtwebsockets-0.9.0-unpatched/examples/examples.pro	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/examples.pro	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/examples.pro qtwebsockets-0.9.0-patched/examples/examples.pro
+--- qtwebsockets-0.9.0-unpatched/examples/examples.pro	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/examples.pro	2015-02-27 09:16:12.328182725 +0000
 @@ -1,8 +1,6 @@
  TEMPLATE = subdirs
  
@@ -480,9 +480,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/exa
 +        echoserver
 +
  qtHaveModule(quick): SUBDIRS += qmlwebsocketclient
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/main.cpp qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/main.cpp
---- qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/main.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/main.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/main.cpp qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/main.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/main.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/main.cpp	2015-02-27 09:16:12.328182725 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -545,9 +545,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/qml
  
  #include <QtGui/QGuiApplication>
  #include <QQuickView>
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml
---- qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml
+--- qtwebsockets-0.9.0-unpatched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/examples/qmlwebsocketclient/qml/qmlwebsocketclient/main.qml	2015-02-27 09:16:12.328182725 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -610,8 +610,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/qml
  
  import QtQuick 2.0
  import Qt.Playground.WebSockets 1.0
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/simplechat/chatclient.html qtwebsockets-0.9.0-patched/examples/simplechat/chatclient.html
---- qtwebsockets-0.9.0-unpatched/examples/simplechat/chatclient.html	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/simplechat/chatclient.html qtwebsockets-0.9.0-patched/examples/simplechat/chatclient.html
+--- qtwebsockets-0.9.0-unpatched/examples/simplechat/chatclient.html	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/simplechat/chatclient.html	1970-01-01 01:00:00.000000000 +0100
 @@ -1,106 +0,0 @@
 -<html>
@@ -720,8 +720,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sim
 -        </script>
 -    </body>
 -</html>
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.cpp qtwebsockets-0.9.0-patched/examples/simplechat/chatserver.cpp
---- qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.cpp qtwebsockets-0.9.0-patched/examples/simplechat/chatserver.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/simplechat/chatserver.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,99 +0,0 @@
 -/****************************************************************************
@@ -823,8 +823,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sim
 -    }
 -}
 -//! [socketDisconnected]
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.h qtwebsockets-0.9.0-patched/examples/simplechat/chatserver.h
---- qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.h	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.h qtwebsockets-0.9.0-patched/examples/simplechat/chatserver.h
+--- qtwebsockets-0.9.0-unpatched/examples/simplechat/chatserver.h	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/simplechat/chatserver.h	1970-01-01 01:00:00.000000000 +0100
 @@ -1,69 +0,0 @@
 -/****************************************************************************
@@ -896,8 +896,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sim
 -};
 -
 -#endif //CHATSERVER_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/simplechat/main.cpp qtwebsockets-0.9.0-patched/examples/simplechat/main.cpp
---- qtwebsockets-0.9.0-unpatched/examples/simplechat/main.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/simplechat/main.cpp qtwebsockets-0.9.0-patched/examples/simplechat/main.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/simplechat/main.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/simplechat/main.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,52 +0,0 @@
 -/****************************************************************************
@@ -952,8 +952,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sim
 -
 -    return a.exec();
 -}
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/simplechat/simplechat.pro qtwebsockets-0.9.0-patched/examples/simplechat/simplechat.pro
---- qtwebsockets-0.9.0-unpatched/examples/simplechat/simplechat.pro	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/simplechat/simplechat.pro qtwebsockets-0.9.0-patched/examples/simplechat/simplechat.pro
+--- qtwebsockets-0.9.0-unpatched/examples/simplechat/simplechat.pro	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/simplechat/simplechat.pro	1970-01-01 01:00:00.000000000 +0100
 @@ -1,17 +0,0 @@
 -QT       += core websockets
@@ -973,8 +973,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sim
 -    chatserver.h
 -
 -OTHER_FILES += *.html
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/main.cpp qtwebsockets-0.9.0-patched/examples/sslechoclient/main.cpp
---- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/main.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/main.cpp qtwebsockets-0.9.0-patched/examples/sslechoclient/main.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/main.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoclient/main.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,52 +0,0 @@
 -/****************************************************************************
@@ -1029,8 +1029,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -
 -    return a.exec();
 -}
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.cpp qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.cpp
---- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.cpp qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,70 +0,0 @@
 -/****************************************************************************
@@ -1103,8 +1103,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -    qDebug() << "Message received:" << message;
 -}
 -//! [onTextMessageReceived]
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.h qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.h
---- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.h	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.h qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.h
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.h	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.h	1970-01-01 01:00:00.000000000 +0100
 @@ -1,67 +0,0 @@
 -/****************************************************************************
@@ -1174,8 +1174,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -};
 -
 -#endif // SSLECHOCLIENT_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.pro qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.pro
---- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.pro	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.pro qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.pro
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoclient/sslechoclient.pro	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoclient/sslechoclient.pro	1970-01-01 01:00:00.000000000 +0100
 @@ -1,15 +0,0 @@
 -QT       += core websockets
@@ -1193,8 +1193,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -
 -HEADERS += \
 -    sslechoclient.h
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.cert qtwebsockets-0.9.0-patched/examples/sslechoserver/localhost.cert
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.cert	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.cert qtwebsockets-0.9.0-patched/examples/sslechoserver/localhost.cert
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.cert	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/localhost.cert	1970-01-01 01:00:00.000000000 +0100
 @@ -1,18 +0,0 @@
 ------BEGIN CERTIFICATE-----
@@ -1215,8 +1215,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -3I090OtKksBE5hy1H9N2E3wxhFTxC+DI5sc7Bj87v3blL4Z3DvRUEHwQHcDccQ0D
 -ERUEcSyn1YGSlDVbVf3CzH4WXxddUBmaSHf4JTuAMy0C0A6IWuMP+rVVvVMIXNM=
 ------END CERTIFICATE-----
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.key qtwebsockets-0.9.0-patched/examples/sslechoserver/localhost.key
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.key	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.key qtwebsockets-0.9.0-patched/examples/sslechoserver/localhost.key
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/localhost.key	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/localhost.key	1970-01-01 01:00:00.000000000 +0100
 @@ -1,27 +0,0 @@
 ------BEGIN RSA PRIVATE KEY-----
@@ -1246,8 +1246,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -6t5Zxy9oEB89S5v5hkgO8//JmopvISSokdvocASMdKE+OmS3JfBmhQK9qVBW/vv/
 -ut2bhPjEzIJyNFKX3xnGI8PREcR2eY+WLhIZ5KiR61tGpktJ4bg=
 ------END RSA PRIVATE KEY-----
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/main.cpp qtwebsockets-0.9.0-patched/examples/sslechoserver/main.cpp
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/main.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/main.cpp qtwebsockets-0.9.0-patched/examples/sslechoserver/main.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/main.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/main.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,52 +0,0 @@
 -/****************************************************************************
@@ -1302,8 +1302,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -
 -    return a.exec();
 -}
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoclient.html qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoclient.html
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoclient.html	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoclient.html qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoclient.html
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoclient.html	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoclient.html	1970-01-01 01:00:00.000000000 +0100
 @@ -1,102 +0,0 @@
 -<html>
@@ -1408,8 +1408,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -        </script>
 -    </body>
 -</html>
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.cpp qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.cpp
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.cpp qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.cpp
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,131 +0,0 @@
 -/****************************************************************************
@@ -1543,8 +1543,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -    }
 -}
 -//! [socketDisconnected]
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.h qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.h
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.h	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.h qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.h
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.h	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.h	1970-01-01 01:00:00.000000000 +0100
 @@ -1,70 +0,0 @@
 -/****************************************************************************
@@ -1617,8 +1617,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -};
 -
 -#endif //SSLECHOSERVER_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.pro qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.pro
---- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.pro	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.pro qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.pro
+--- qtwebsockets-0.9.0-unpatched/examples/sslechoserver/sslechoserver.pro	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/examples/sslechoserver/sslechoserver.pro	1970-01-01 01:00:00.000000000 +0100
 @@ -1,17 +0,0 @@
 -QT       += core websockets
@@ -1638,18 +1638,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/examples/ssl
 -    sslechoserver.h
 -
 -OTHER_FILES += sslechoclient.html
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/.qmake.conf qtwebsockets-0.9.0-patched/.qmake.conf
---- qtwebsockets-0.9.0-unpatched/.qmake.conf	2015-01-26 12:55:26.685030218 +0000
-+++ qtwebsockets-0.9.0-patched/.qmake.conf	2015-01-26 12:55:25.021073579 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/.qmake.conf qtwebsockets-0.9.0-patched/.qmake.conf
+--- qtwebsockets-0.9.0-unpatched/.qmake.conf	2015-02-27 09:16:13.500152184 +0000
++++ qtwebsockets-0.9.0-patched/.qmake.conf	2015-02-27 09:16:12.296183559 +0000
 @@ -1,5 +1 @@
  load(qt_build_config)
 -
 -CONFIG += qt_example_installs
 -
 -MODULE_VERSION = 5.2.0
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp
---- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp
+--- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.cpp	2015-02-27 09:16:12.328182725 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -1712,9 +1712,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/
  
  #include "qmlwebsockets_plugin.h"
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h
---- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h
+--- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qmlwebsockets_plugin.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -1777,9 +1777,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/
  
  #ifndef QMLWEBSOCKET_PLUGIN_H
  #define QMLWEBSOCKET_PLUGIN_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.cpp qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.cpp
---- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.cpp qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.cpp
+--- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.cpp	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -1842,9 +1842,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/
  
  #include "qqmlwebsocket.h"
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.h qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.h
---- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.h qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.h
+--- qtwebsockets-0.9.0-unpatched/src/imports/qmlwebsockets/qqmlwebsocket.h	2015-02-27 09:16:13.504152080 +0000
++++ qtwebsockets-0.9.0-patched/src/imports/qmlwebsockets/qqmlwebsocket.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -1907,8 +1907,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/imports/
  
  #ifndef QQMLWEBSOCKET_H
  #define QQMLWEBSOCKET_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/doc/qtwebsockets.qdocconfig qtwebsockets-0.9.0-patched/src/websockets/doc/qtwebsockets.qdocconfig
---- qtwebsockets-0.9.0-unpatched/src/websockets/doc/qtwebsockets.qdocconfig	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/doc/qtwebsockets.qdocconfig qtwebsockets-0.9.0-patched/src/websockets/doc/qtwebsockets.qdocconfig
+--- qtwebsockets-0.9.0-unpatched/src/websockets/doc/qtwebsockets.qdocconfig	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/doc/qtwebsockets.qdocconfig	1970-01-01 01:00:00.000000000 +0100
 @@ -1,43 +0,0 @@
 -include($QT_INSTALL_DOCS/global/qt-module-defaults.qdocconf)
@@ -1954,9 +1954,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -navigation.cppclassespage                           = "Qt WebSockets C++ Classes"
 -
 -#imagedirs                                          += ./images
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/doc/qwebsockets.qdoc qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdoc
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/doc/qwebsockets.qdoc qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdoc
 --- qtwebsockets-0.9.0-unpatched/src/websockets/doc/qwebsockets.qdoc	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdoc	2015-01-26 12:55:25.065072434 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdoc	2015-02-27 09:16:12.332182621 +0000
 @@ -0,0 +1,8 @@
 +/*!
 +  \module QtWebSockets
@@ -1966,9 +1966,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 +  It solely depends on Qt (no external depencies).
 +  The module contains 2 main classes: QWebSocket and QWebSocketServer, with which one can create client- and server applications.
 + */
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/doc/qwebsockets.qdocconfig qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdocconfig
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/doc/qwebsockets.qdocconfig qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdocconfig
 --- qtwebsockets-0.9.0-unpatched/src/websockets/doc/qwebsockets.qdocconfig	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdocconfig	2015-01-26 12:55:25.065072434 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/doc/qwebsockets.qdocconfig	2015-02-27 09:16:12.332182621 +0000
 @@ -0,0 +1,23 @@
 +include($QT_INSTALL_DOCS/global/qt-module-defaults.qdocconf)
 +
@@ -1994,8 +1994,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 +
 +depends     += qtdoc qtnetwork qtcore
 \ No newline at end of file
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp qtwebsockets-0.9.0-patched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp qtwebsockets-0.9.0-patched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/doc/snippets/src_websockets_ssl_qwebsocket.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,26 +0,0 @@
 -/****************************************************************************
@@ -2024,8 +2024,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -** $QT_END_LICENSE$
 -**
 -****************************************************************************/
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/index.qdoc qtwebsockets-0.9.0-patched/src/websockets/doc/src/index.qdoc
---- qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/index.qdoc	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/index.qdoc qtwebsockets-0.9.0-patched/src/websockets/doc/src/index.qdoc
+--- qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/index.qdoc	2015-02-27 09:16:13.504152080 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/doc/src/index.qdoc	1970-01-01 01:00:00.000000000 +0100
 @@ -1,57 +0,0 @@
 -/****************************************************************************
@@ -2085,8 +2085,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -    \li \l{Qt WebSockets Examples}{Examples}
 -    \endlist
 -*/
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/qtwebsockets-module.qdoc qtwebsockets-0.9.0-patched/src/websockets/doc/src/qtwebsockets-module.qdoc
---- qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/qtwebsockets-module.qdoc	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/qtwebsockets-module.qdoc qtwebsockets-0.9.0-patched/src/websockets/doc/src/qtwebsockets-module.qdoc
+--- qtwebsockets-0.9.0-unpatched/src/websockets/doc/src/qtwebsockets-module.qdoc	2015-02-27 09:16:13.508151975 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/doc/src/qtwebsockets-module.qdoc	1970-01-01 01:00:00.000000000 +0100
 @@ -1,47 +0,0 @@
 -/****************************************************************************
@@ -2136,8 +2136,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -    QT += websockets
 -    \endcode
 -*/
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qsslserver_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.cpp	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qsslserver_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.cpp	2015-02-27 09:16:13.508151975 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/qsslserver_p.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,87 +0,0 @@
 -/****************************************************************************
@@ -2227,8 +2227,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -       delete pSslSocket;
 -    }
 -}
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.h qtwebsockets-0.9.0-patched/src/websockets/qsslserver_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.h	2015-01-26 12:55:26.717029384 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.h qtwebsockets-0.9.0-patched/src/websockets/qsslserver_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qsslserver_p.h	2015-02-27 09:16:13.508151975 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/qsslserver_p.h	1970-01-01 01:00:00.000000000 +0100
 @@ -1,78 +0,0 @@
 -/****************************************************************************
@@ -2309,9 +2309,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -QT_END_NAMESPACE
 -
 -#endif // QSSLSERVER_P_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -2380,9 +2380,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  }
 -
 -QT_END_NAMESPACE
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,47 +1,25 @@
 -/****************************************************************************
 -**
@@ -2450,9 +2450,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
  QT_BEGIN_NAMESPACE
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator_p.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator_p.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketcorsauthenticator_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketcorsauthenticator_p.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,48 +1,8 @@
 -/****************************************************************************
 -**
@@ -2511,9 +2511,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -QT_END_NAMESPACE
 -
  #endif // QWEBSOCKETCORSAUTHENTICATOR_P_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -2763,9 +2763,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
      \brief Returns the current state of the socket
   */
  QAbstractSocket::SocketState QWebSocket::state() const
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -2857,9 +2857,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  }
  
  /*!
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketdataprocessor_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketdataprocessor_p.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -2937,9 +2937,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  #include "qwebsocketprotocol.h"
  
  QT_BEGIN_NAMESPACE
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -3032,9 +3032,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
                          processingState = PS_READ_PAYLOAD;
                      }
                  }
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketframe_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketframe_p.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,49 +1,27 @@
 -/****************************************************************************
 -**
@@ -3114,9 +3114,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
      QWebSocketProtocol::CloseCode closeCode() const;
      QString closeReason() const;
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,57 +1,32 @@
 -/****************************************************************************
 -**
@@ -3238,9 +3238,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
  private:
      QWebSocket(QTcpSocket *pTcpSocket, QWebSocketProtocol::Version version, QObject *parent = Q_NULLPTR);
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,55 +1,31 @@
 -/****************************************************************************
 -**
@@ -3344,9 +3344,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
                  m_key = m_headers.value(QStringLiteral("Sec-WebSocket-Key"), QStringLiteral(""));
                  const QString upgrade = m_headers.value(QStringLiteral("Upgrade"), QStringLiteral(""));           //must be equal to "websocket", case-insensitive
                  const QString connection = m_headers.value(QStringLiteral("Connection"), QStringLiteral(""));     //must contain "Upgrade", case-insensitive
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakerequest_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakerequest_p.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -3442,9 +3442,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
  QT_END_NAMESPACE
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.cpp	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,58 +1,33 @@
 -/****************************************************************************
 -**
@@ -3540,9 +3540,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
              if (matchingVersions.isEmpty())
              {
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.h	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockethandshakeresponse_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockethandshakeresponse_p.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -3638,9 +3638,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  QT_END_NAMESPACE
  
  #endif // QWEBSOCKETHANDSHAKERESPONSE_P_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.cpp	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.cpp	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -1,68 +1,45 @@
 -/****************************************************************************
 -**
@@ -4678,9 +4678,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  }
  
  QT_END_NAMESPACE
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.h	2015-01-26 12:55:26.717029384 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.h	2015-01-26 12:55:25.065072434 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocket_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocket_p.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -4834,9 +4834,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
      friend class QWebSocketServerPrivate;
  };
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.cpp
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.cpp
 --- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.cpp	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.cpp	2015-01-26 12:55:25.069072330 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.cpp	2015-02-27 09:16:12.332182621 +0000
 @@ -0,0 +1,166 @@
 +/*
 +QWebSockets implements the WebSocket protocol as defined in RFC 6455.
@@ -5004,9 +5004,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 +}	//end namespace WebSocketProtocol
 +
 +QT_END_NAMESPACE
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.h	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,53 +1,31 @@
 -/****************************************************************************
 -**
@@ -5105,8 +5105,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  inline Version currentVersion() { return V_LATEST; }
  
  }	//end namespace QWebSocketProtocol
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.cpp	2015-01-26 12:55:26.721029281 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.cpp	2015-02-27 09:16:13.508151975 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol_p.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,181 +0,0 @@
 -/****************************************************************************
@@ -5290,8 +5290,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -}	//end namespace WebSocketProtocol
 -
 -QT_END_NAMESPACE
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.h	2015-01-26 12:55:26.721029281 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketprotocol_p.h	2015-02-27 09:16:13.508151975 +0000
 +++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketprotocol_p.h	1970-01-01 01:00:00.000000000 +0100
 @@ -1,75 +0,0 @@
 -/****************************************************************************
@@ -5369,9 +5369,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
 -QT_END_NAMESPACE
 -
 -#endif // QWEBSOCKETPROTOCOL_P_H
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.cpp	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -5556,9 +5556,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
      Returns an error code for the last error that occurred.
      \sa errorString()
   */
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.h	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver.h	2015-02-27 09:16:12.336182517 +0000
 @@ -1,58 +1,31 @@
 -/****************************************************************************
 -**
@@ -5694,9 +5694,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
  private:
      QWebSocketServerPrivate * const d_ptr;
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.cpp
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.cpp	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.cpp qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.cpp
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.cpp	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -1,49 +1,27 @@
 -/****************************************************************************
 -**
@@ -5868,9 +5868,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
      \internal
   */
  void QWebSocketServerPrivate::onNewConnection()
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.h	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.h qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsocketserver_p.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsocketserver_p.h	2015-02-27 09:16:12.336182517 +0000
 @@ -1,43 +1,21 @@
 -/****************************************************************************
 -**
@@ -6004,9 +6004,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
      QQueue<QWebSocket *> m_pendingConnections;
  
      void addPendingConnection(QWebSocket *pWebSocket);
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockets_global.h qtwebsockets-0.9.0-patched/src/websockets/qwebsockets_global.h
---- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockets_global.h	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockets_global.h	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockets_global.h qtwebsockets-0.9.0-patched/src/websockets/qwebsockets_global.h
+--- qtwebsockets-0.9.0-unpatched/src/websockets/qwebsockets_global.h	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/qwebsockets_global.h	2015-02-27 09:16:12.332182621 +0000
 @@ -1,48 +1,26 @@
 -/****************************************************************************
 -**
@@ -6075,9 +6075,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  
  QT_BEGIN_NAMESPACE
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websockets/websockets.pro qtwebsockets-0.9.0-patched/src/websockets/websockets.pro
---- qtwebsockets-0.9.0-unpatched/src/websockets/websockets.pro	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/src/websockets/websockets.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/src/websockets/websockets.pro qtwebsockets-0.9.0-patched/src/websockets/websockets.pro
+--- qtwebsockets-0.9.0-unpatched/src/websockets/websockets.pro	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/src/websockets/websockets.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,15 +1,21 @@
 -load(qt_build_config)
 +QT += network
@@ -6134,18 +6134,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/src/websocke
  HEADERS += $$PUBLIC_HEADERS $$PRIVATE_HEADERS
 -
 -load(qt_module)
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/sync.profile qtwebsockets-0.9.0-patched/sync.profile
---- qtwebsockets-0.9.0-unpatched/sync.profile	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/sync.profile	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/sync.profile qtwebsockets-0.9.0-patched/sync.profile
+--- qtwebsockets-0.9.0-unpatched/sync.profile	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/sync.profile	2015-02-27 09:16:12.336182517 +0000
 @@ -15,5 +15,4 @@
  
  %dependencies = (
      "qtbase" => "",
 -    "qtdeclarative" => "",
  );
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/auto.pro qtwebsockets-0.9.0-patched/tests/auto/auto.pro
---- qtwebsockets-0.9.0-unpatched/tests/auto/auto.pro	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/auto.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/auto.pro qtwebsockets-0.9.0-patched/tests/auto/auto.pro
+--- qtwebsockets-0.9.0-unpatched/tests/auto/auto.pro	2015-02-27 09:16:13.508151975 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/auto.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,10 +1,10 @@
  TEMPLATE = subdirs
  
@@ -6160,18 +6160,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/a
 -   handshakerequest \
 -   websocketcorsauthenticator
 +   handshakerequest
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/dataprocessor.pro qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/dataprocessor.pro
---- qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/dataprocessor.pro	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/dataprocessor.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/dataprocessor.pro qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/dataprocessor.pro
+--- qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/dataprocessor.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/dataprocessor.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,4 +1,5 @@
  CONFIG += console
 +CONFIG += c++11
  CONFIG += testcase
  CONFIG -= app_bundle
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/tst_dataprocessor.cpp qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/tst_dataprocessor.cpp
---- qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/tst_dataprocessor.cpp	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/tst_dataprocessor.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/tst_dataprocessor.cpp qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/tst_dataprocessor.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/auto/dataprocessor/tst_dataprocessor.cpp	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/dataprocessor/tst_dataprocessor.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -40,13 +40,15 @@
  ****************************************************************************/
  #include <QtTest/QtTest>
@@ -6215,18 +6215,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/d
  }
  
  void tst_DataProcessor::goodTextFrame()
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/handshakerequest.pro qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/handshakerequest.pro
---- qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/handshakerequest.pro	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/handshakerequest.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/handshakerequest.pro qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/handshakerequest.pro
+--- qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/handshakerequest.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/handshakerequest.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,4 +1,5 @@
  CONFIG += console
 +CONFIG += c++11
  CONFIG += testcase
  CONFIG -= app_bundle
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/tst_handshakerequest.cpp qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/tst_handshakerequest.cpp
---- qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/tst_handshakerequest.cpp	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/tst_handshakerequest.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/tst_handshakerequest.cpp qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/tst_handshakerequest.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/auto/handshakerequest/tst_handshakerequest.cpp	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/handshakerequest/tst_handshakerequest.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -40,12 +40,12 @@
  ****************************************************************************/
  #include <QtTest/QtTest>
@@ -6292,9 +6292,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/h
      QCOMPARE(request.resourceName().length(), 5);
      QCOMPARE(request.versions().length(), 6);
      //should be 13 since the list is ordered in decreasing order
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp
---- qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/tst_websocketcorsauthenticator.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -40,12 +40,12 @@
  ****************************************************************************/
  #include <QtTest/QtTest>
@@ -6313,18 +6313,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/w
  
  QT_USE_NAMESPACE
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro
---- qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro	2015-01-26 12:55:26.721029281 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro
+--- qtwebsockets-0.9.0-unpatched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/websocketcorsauthenticator/websocketcorsauthenticator.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,4 +1,5 @@
  CONFIG += console
 +CONFIG += c++11
  CONFIG += testcase
  CONFIG -= app_bundle
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/tst_websocketframe.cpp qtwebsockets-0.9.0-patched/tests/auto/websocketframe/tst_websocketframe.cpp
---- qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/tst_websocketframe.cpp	2015-01-26 12:55:26.725029177 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/websocketframe/tst_websocketframe.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/tst_websocketframe.cpp qtwebsockets-0.9.0-patched/tests/auto/websocketframe/tst_websocketframe.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/tst_websocketframe.cpp	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/websocketframe/tst_websocketframe.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -45,7 +45,6 @@
  #include <QtEndian>
  
@@ -6412,18 +6412,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/w
      QCOMPARE(frame.rsv1(), rsv1);
      QCOMPARE(frame.rsv2(), rsv2);
      QCOMPARE(frame.rsv3(), rsv3);
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/websocketframe.pro qtwebsockets-0.9.0-patched/tests/auto/websocketframe/websocketframe.pro
---- qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/websocketframe.pro	2015-01-26 12:55:26.725029177 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/websocketframe/websocketframe.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/websocketframe.pro qtwebsockets-0.9.0-patched/tests/auto/websocketframe/websocketframe.pro
+--- qtwebsockets-0.9.0-unpatched/tests/auto/websocketframe/websocketframe.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/websocketframe/websocketframe.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,4 +1,5 @@
  CONFIG += console
 +CONFIG += c++11
  CONFIG += testcase
  CONFIG -= app_bundle
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp
---- qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp	2015-01-26 12:55:26.725029177 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/tst_websocketprotocol.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -40,18 +40,15 @@
  ****************************************************************************/
  #include <QtTest/QtTest>
@@ -6474,18 +6474,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/w
  
      QWebSocketProtocol::mask(data, inputdata.size(), mask);
      QCOMPARE(QByteArray::fromRawData(data, inputdata.size()), result);
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/websocketprotocol.pro qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/websocketprotocol.pro
---- qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/websocketprotocol.pro	2015-01-26 12:55:26.725029177 +0000
-+++ qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/websocketprotocol.pro	2015-01-26 12:55:25.069072330 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/websocketprotocol.pro qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/websocketprotocol.pro
+--- qtwebsockets-0.9.0-unpatched/tests/auto/websocketprotocol/websocketprotocol.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/auto/websocketprotocol/websocketprotocol.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -1,4 +1,5 @@
  CONFIG += console
 +CONFIG += c++11
  CONFIG += testcase
  CONFIG -= app_bundle
  
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/autobahn.pro qtwebsockets-0.9.0-patched/tests/autobahn/autobahn.pro
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/autobahn.pro qtwebsockets-0.9.0-patched/tests/autobahn/autobahn.pro
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/autobahn.pro	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/autobahn.pro	2015-01-26 12:55:25.069072330 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/autobahn.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,8 @@
 +TEMPLATE = subdirs
 +
@@ -6495,9 +6495,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +
 +
 +
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/compliance/compliance.pro qtwebsockets-0.9.0-patched/tests/autobahn/compliance/compliance.pro
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/compliance/compliance.pro qtwebsockets-0.9.0-patched/tests/autobahn/compliance/compliance.pro
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/compliance/compliance.pro	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/compliance/compliance.pro	2015-01-26 12:55:25.069072330 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/compliance/compliance.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,14 @@
 +CONFIG += console
 +CONFIG += c++11
@@ -6513,9 +6513,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +SOURCES += tst_compliance.cpp
 +
 +DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/compliance/tst_compliance.cpp qtwebsockets-0.9.0-patched/tests/autobahn/compliance/tst_compliance.cpp
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/compliance/tst_compliance.cpp qtwebsockets-0.9.0-patched/tests/autobahn/compliance/tst_compliance.cpp
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/compliance/tst_compliance.cpp	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/compliance/tst_compliance.cpp	2015-01-26 12:55:25.069072330 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/compliance/tst_compliance.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,125 @@
 +#include <QtTest/QtTest>
 +#include <QtTest/qtestcase.h>
@@ -6642,9 +6642,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +
 +#include "tst_compliance.moc"
 +
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/echoserver.py qtwebsockets-0.9.0-patched/tests/autobahn/scripts/echoserver.py
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/echoserver.py qtwebsockets-0.9.0-patched/tests/autobahn/scripts/echoserver.py
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/echoserver.py	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/echoserver.py	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/echoserver.py	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,58 @@
 +###############################################################################
 +##
@@ -6704,9 +6704,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +
 +   reactor.run()
 +
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/fuzzingclient.json qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingclient.json
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/fuzzingclient.json qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingclient.json
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/fuzzingclient.json	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingclient.json	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingclient.json	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,17 @@
 +
 +{
@@ -6725,9 +6725,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +   "exclude-cases": [],
 +   "exclude-agent-cases": {}
 +}
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/fuzzingserver.json qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingserver.json
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/fuzzingserver.json qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingserver.json
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/fuzzingserver.json	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingserver.json	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/fuzzingserver.json	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,12 @@
 +
 +{
@@ -6741,9 +6741,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +   "exclude-cases": [],
 +   "exclude-agent-cases": {}
 +}
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/start_basic_sockettests.sh qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_basic_sockettests.sh
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/start_basic_sockettests.sh qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_basic_sockettests.sh
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/start_basic_sockettests.sh	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_basic_sockettests.sh	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_basic_sockettests.sh	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,10 @@
 +#cd test
 +#/usr/local/bin/wstest -m echoserver -w ws://localhost:9000 &
@@ -6755,19 +6755,19 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +#pid=$(ps -eo pid,command,lstart | grep '/usr/bin/python' | tail -1 | grep -e '^ (\d+)' -E -o | grep -e '(\d+)' -E -o)
 +#kill -9 $pid
 +
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/start_echo_server.sh qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_echo_server.sh
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/start_echo_server.sh qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_echo_server.sh
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/start_echo_server.sh	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_echo_server.sh	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/start_echo_server.sh	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1 @@
 +/usr/bin/python echoserver.py -w &
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/stop_echo_server.sh qtwebsockets-0.9.0-patched/tests/autobahn/scripts/stop_echo_server.sh
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/stop_echo_server.sh qtwebsockets-0.9.0-patched/tests/autobahn/scripts/stop_echo_server.sh
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/scripts/stop_echo_server.sh	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/stop_echo_server.sh	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/scripts/stop_echo_server.sh	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1 @@
 +#wstest -m echoserver -w ws://localhost:9000 &
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/websockets/tst_websockets.cpp qtwebsockets-0.9.0-patched/tests/autobahn/websockets/tst_websockets.cpp
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/websockets/tst_websockets.cpp qtwebsockets-0.9.0-patched/tests/autobahn/websockets/tst_websockets.cpp
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/websockets/tst_websockets.cpp	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/websockets/tst_websockets.cpp	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/websockets/tst_websockets.cpp	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,177 @@
 +#include <QtTest/QtTest>
 +#include <QtTest/qtestcase.h>
@@ -6946,9 +6946,9 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +
 +#include "tst_websockets.moc"
 +
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autobahn/websockets/websockets.pro qtwebsockets-0.9.0-patched/tests/autobahn/websockets/websockets.pro
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/autobahn/websockets/websockets.pro qtwebsockets-0.9.0-patched/tests/autobahn/websockets/websockets.pro
 --- qtwebsockets-0.9.0-unpatched/tests/autobahn/websockets/websockets.pro	1970-01-01 01:00:00.000000000 +0100
-+++ qtwebsockets-0.9.0-patched/tests/autobahn/websockets/websockets.pro	2015-01-26 12:55:25.073072226 +0000
++++ qtwebsockets-0.9.0-patched/tests/autobahn/websockets/websockets.pro	2015-02-27 09:16:12.336182517 +0000
 @@ -0,0 +1,14 @@
 +CONFIG += console
 +CONFIG += c++11
@@ -6964,8 +6964,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/autoba
 +SOURCES += tst_websockets.cpp
 +
 +DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual/compliance/compliance.pro qtwebsockets-0.9.0-patched/tests/manual/compliance/compliance.pro
---- qtwebsockets-0.9.0-unpatched/tests/manual/compliance/compliance.pro	2015-01-26 12:55:26.725029177 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/manual/compliance/compliance.pro qtwebsockets-0.9.0-patched/tests/manual/compliance/compliance.pro
+--- qtwebsockets-0.9.0-unpatched/tests/manual/compliance/compliance.pro	2015-02-27 09:16:13.512151871 +0000
 +++ qtwebsockets-0.9.0-patched/tests/manual/compliance/compliance.pro	1970-01-01 01:00:00.000000000 +0100
 @@ -1,14 +0,0 @@
 -CONFIG += console
@@ -6982,8 +6982,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual
 -SOURCES += tst_compliance.cpp
 -
 -DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual/compliance/tst_compliance.cpp qtwebsockets-0.9.0-patched/tests/manual/compliance/tst_compliance.cpp
---- qtwebsockets-0.9.0-unpatched/tests/manual/compliance/tst_compliance.cpp	2015-01-26 12:55:26.725029177 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/manual/compliance/tst_compliance.cpp qtwebsockets-0.9.0-patched/tests/manual/compliance/tst_compliance.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/manual/compliance/tst_compliance.cpp	2015-02-27 09:16:13.512151871 +0000
 +++ qtwebsockets-0.9.0-patched/tests/manual/compliance/tst_compliance.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,167 +0,0 @@
 -/****************************************************************************
@@ -7153,8 +7153,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual
 -
 -#include "tst_compliance.moc"
 -
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual/manual.pro qtwebsockets-0.9.0-patched/tests/manual/manual.pro
---- qtwebsockets-0.9.0-unpatched/tests/manual/manual.pro	2015-01-26 12:55:26.725029177 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/manual/manual.pro qtwebsockets-0.9.0-patched/tests/manual/manual.pro
+--- qtwebsockets-0.9.0-unpatched/tests/manual/manual.pro	2015-02-27 09:16:13.512151871 +0000
 +++ qtwebsockets-0.9.0-patched/tests/manual/manual.pro	1970-01-01 01:00:00.000000000 +0100
 @@ -1,8 +0,0 @@
 -TEMPLATE = subdirs
@@ -7165,8 +7165,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual
 -
 -
 -
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual/websockets/tst_websockets.cpp qtwebsockets-0.9.0-patched/tests/manual/websockets/tst_websockets.cpp
---- qtwebsockets-0.9.0-unpatched/tests/manual/websockets/tst_websockets.cpp	2015-01-26 12:55:26.725029177 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/manual/websockets/tst_websockets.cpp qtwebsockets-0.9.0-patched/tests/manual/websockets/tst_websockets.cpp
+--- qtwebsockets-0.9.0-unpatched/tests/manual/websockets/tst_websockets.cpp	2015-02-27 09:16:13.512151871 +0000
 +++ qtwebsockets-0.9.0-patched/tests/manual/websockets/tst_websockets.cpp	1970-01-01 01:00:00.000000000 +0100
 @@ -1,217 +0,0 @@
 -/****************************************************************************
@@ -7386,8 +7386,8 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual
 -
 -#include "tst_websockets.moc"
 -
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual/websockets/websockets.pro qtwebsockets-0.9.0-patched/tests/manual/websockets/websockets.pro
---- qtwebsockets-0.9.0-unpatched/tests/manual/websockets/websockets.pro	2015-01-26 12:55:26.725029177 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/manual/websockets/websockets.pro qtwebsockets-0.9.0-patched/tests/manual/websockets/websockets.pro
+--- qtwebsockets-0.9.0-unpatched/tests/manual/websockets/websockets.pro	2015-02-27 09:16:13.512151871 +0000
 +++ qtwebsockets-0.9.0-patched/tests/manual/websockets/websockets.pro	1970-01-01 01:00:00.000000000 +0100
 @@ -1,14 +0,0 @@
 -CONFIG += console
@@ -7404,18 +7404,18 @@ diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/manual
 -SOURCES += tst_websockets.cpp
 -
 -DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/tests/tests.pro qtwebsockets-0.9.0-patched/tests/tests.pro
---- qtwebsockets-0.9.0-unpatched/tests/tests.pro	2015-01-26 12:55:26.725029177 +0000
-+++ qtwebsockets-0.9.0-patched/tests/tests.pro	2015-01-26 12:55:25.073072226 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/tests/tests.pro qtwebsockets-0.9.0-patched/tests/tests.pro
+--- qtwebsockets-0.9.0-unpatched/tests/tests.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/tests/tests.pro	2015-02-27 09:16:12.340182412 +0000
 @@ -2,4 +2,4 @@
  
  CONFIG += no_docs_target
  
 -SUBDIRS += auto
 +SUBDIRS += auto autobahn
-diff -aNurd --binary '--exclude=.git*' qtwebsockets-0.9.0-unpatched/websockets.pro qtwebsockets-0.9.0-patched/websockets.pro
---- qtwebsockets-0.9.0-unpatched/websockets.pro	2015-01-26 12:55:26.725029177 +0000
-+++ qtwebsockets-0.9.0-patched/websockets.pro	2015-01-26 12:55:25.073072226 +0000
+diff -aNurd --binary '--exclude=.git*' '--exclude=.DEPS.git' qtwebsockets-0.9.0-unpatched/websockets.pro qtwebsockets-0.9.0-patched/websockets.pro
+--- qtwebsockets-0.9.0-unpatched/websockets.pro	2015-02-27 09:16:13.512151871 +0000
++++ qtwebsockets-0.9.0-patched/websockets.pro	2015-02-27 09:16:12.340182412 +0000
 @@ -1,2 +1 @@
 -load(configure)
  load(qt_parts)
